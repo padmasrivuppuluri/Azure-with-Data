@@ -1,15 +1,16 @@
 ### Azure Data Factory (ADF)
 1. Azure Data Factory (ADF) is a cloud-based ETL/ELT tool.
 2. It allows you to extract, transform, and load (ETL) or extract, load, and transform (ELT) data from various sources to destinations.
+   
 Source ---------------- ETL/ELT ---------------- Destination
 SQL DB Connectors Data Lake
 CSV Files
 APIs
 HTTP Connections
 
-3. Connectors are used to connect to different data sources.
-4. Transformations can be done using Data Flows, which run on Spark behind the scenes.
-5. ADF provides a GUI-based interface, so transformations can be done without writing code.
+4. Connectors are used to connect to different data sources.
+5. Transformations can be done using Data Flows, which run on Spark behind the scenes.
+6. ADF provides a GUI-based interface, so transformations can be done without writing code.
 
 ### 1. Key Azure Concepts
 #### Resource Group
@@ -159,6 +160,7 @@ Goal: Copy data from an **API or GitHub** to **Data Lake**.
 
 ## 11. Visual Flow (Diagram)
 ![ADF workflow.png](ADF%20workflow.png)
+
 
 
 
