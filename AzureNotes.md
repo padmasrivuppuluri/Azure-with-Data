@@ -3,9 +3,13 @@
 2. It allows you to extract, transform, and load (ETL) or extract, load, and transform (ELT) data from various sources to destinations.
    
 Source ---------------- ETL/ELT ---------------- Destination
+
 SQL DB Connectors Data Lake
+
 CSV Files
+
 APIs
+
 HTTP Connections
 
 4. Connectors are used to connect to different data sources.
@@ -160,6 +164,7 @@ Goal: Copy data from an **API or GitHub** to **Data Lake**.
 
 ## 11. Visual Flow (Diagram)
 ![ADF workflow.png](ADF%20workflow.png)
+
 
 
 
