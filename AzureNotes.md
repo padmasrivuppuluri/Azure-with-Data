@@ -51,7 +51,9 @@ HTTP Connections
 ### 4. Linked Services and Datasets
 #### Linked Service
 Defines the **connection** between ADF and a data source or destination.
+
 SQL DB -------------> ADF --------------> Data Lake
+
 (Linked Service connection)
 
 #### Dataset
@@ -88,6 +90,7 @@ ADF has 4 main tabs:
 
 ### 8. Copy Activity (Data Migration)
 Used to **copy/migrate data** from **source to destination**.
+
 Source ---------------- Copy Data Activity ---------------- Sink (Destination)
 
 #### Steps:
@@ -164,6 +167,7 @@ Goal: Copy data from an **API or GitHub** to **Data Lake**.
 
 ## 11. Visual Flow (Diagram)
 ![ADF workflow.png](ADF%20workflow.png)
+
 
 
 
